@@ -1,0 +1,15 @@
+pandas
+numpy
+matplotlib
+seaborn
+plotly
+kaleido
+scikit-learn
+nltk
+wordcloud
+textblob
+scipy
+streamlit
+xgboost
+Pillow
+requests
